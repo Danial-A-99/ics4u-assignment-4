@@ -1,3 +1,5 @@
 import { Header } from "./Header";
 
-<Header></Header>;
+export const MovieView = () => {
+  return <Header></Header>;
+};
