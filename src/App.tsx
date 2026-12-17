@@ -6,7 +6,7 @@ export const App = () => {
   return (
     <Routes>
       <Route element={<HomeView />} path="/" />
-      <Route element={<MovieView />} path="/cool"></Route>
+      <Route element={<MovieView />} path="/cool" />
       <Route element={<MainLayout />}></Route>
       <Route element={<ErrorView />} path="*" />
     </Routes>
