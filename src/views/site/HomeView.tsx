@@ -15,7 +15,7 @@ export const HomeView = () => {
   const { data } = useTmdb<ListsResponse>(`${DISCOVER_MOVIE}`, { page: 1 });
 
   console.log(data);
-  const testpath = data?.results[0].backdrop_path as string;
+  const testpath = data?.results[4].poster_path as string;
 
   if (!data) {
     return <Loading />;
@@ -38,7 +38,7 @@ export const HomeView = () => {
           Enter
         </Button>
 
-        <img src={getImageUrl(testpath)} style={{ borderRadius: "var(--radius-3)", display: "block", width: "100%" }} />
+        <img src={getImageUrl(testpath)} style={{ borderRadius: "var(--radius-3)", display: "block", width: "10%" }} />
 
         <Separator my="3" size="4" />
         <Flex direction="row" gapX="8">
