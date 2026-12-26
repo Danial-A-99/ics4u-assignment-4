@@ -2,20 +2,19 @@ import { Loading } from "@ics4u-assignment-04/components";
 import { DISCOVER_MOVIE } from "@ics4u-assignment-04/constants";
 import { useTmdb } from "@ics4u-assignment-04/hooks";
 import type { ListsResponse } from "@ics4u-assignment-04/types";
-import { getImageUrl } from "@ics4u-assignment-04/utils";
-import { Avatar, Button, Container, Flex, Heading, Link, Separator, Text } from "@radix-ui/themes";
-import { FaGithub } from "react-icons/fa";
+import { Avatar, Button, Container, Flex, Heading } from "@radix-ui/themes";
 import { FiFilm } from "react-icons/fi";
 import { GoPeople } from "react-icons/go";
 import { SlScreenDesktop } from "react-icons/sl";
 import { useNavigate } from "react-router-dom";
+import { Footer } from "./Footer";
 
 export const HomeView = () => {
   const navigate = useNavigate();
   const { data } = useTmdb<ListsResponse>(`${DISCOVER_MOVIE}`, { page: 1 });
 
   console.log(data);
-  const testpath = data?.results[4].poster_path as string;
+  const testpath = data?.results[0].poster_path as string;
 
   if (!data) {
     return <Loading />;
@@ -38,16 +37,7 @@ export const HomeView = () => {
           Enter
         </Button>
 
-        <img src={getImageUrl(testpath)} style={{ borderRadius: "var(--radius-3)", display: "block", width: "10%" }} />
-
-        <Separator my="3" size="4" />
-        <Flex direction="row" gapX="8">
-          <Text size="1">Built with React, Vite, Radix UI and React Router</Text>
-          <Link href="https://github.com/Danial-A-99">
-            <FaGithub size={20} />
-            GitHub
-          </Link>
-        </Flex>
+        <Footer />
       </Flex>
     </Container>
   );

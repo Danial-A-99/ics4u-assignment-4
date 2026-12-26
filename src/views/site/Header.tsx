@@ -1,7 +1,12 @@
-import { Flex, TabNav, Text, TextField } from "@radix-ui/themes";
-import { FaMagnifyingGlass } from "react-icons/fa6";
+import { SearchBar } from "@ics4u-assignment-04/components";
+import { Flex, TabNav, Text } from "@radix-ui/themes";
+import { useState } from "react";
 
 export const Header = () => {
+  const [query, setQuery] = useState(""); 
+
+  console.log(query);
+
   return (
     <Flex>
       <Text>TMDB Explorer</Text>
@@ -13,11 +18,7 @@ export const Header = () => {
         <TabNav.Link href="#">Trending</TabNav.Link>
         <TabNav.Link href="#">Genre</TabNav.Link>
       </TabNav.Root>
-      <TextField.Root placeholder="Search...">
-        <TextField.Slot>
-          <FaMagnifyingGlass height="16" width="16" />
-        </TextField.Slot>
-      </TextField.Root>
+      <SearchBar onChange={setQuery} value={query} />
     </Flex>
   );
 };
