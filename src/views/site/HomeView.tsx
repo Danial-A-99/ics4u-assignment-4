@@ -37,7 +37,7 @@ export const HomeView = () => {
             TMDB Explorer
           </Heading>
         </Flex>
-        <Button onClick={() => navigate("/cool")} size="2">
+        <Button onClick={() => navigate("/movie/category/now_playing")} size="2">
           Enter
         </Button>
 

@@ -5,7 +5,7 @@ import { useState } from "react";
 export const Header = () => {
   const [query, setQuery] = useState("");
 
-  console.log(query);
+ //console.log(query);
 
   return (
     <>
