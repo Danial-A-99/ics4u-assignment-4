@@ -45,16 +45,16 @@ export const MovieView = () => {
       <Flex direction="column" gap={"4"}>
         <Header />
         <TabNav.Root>
-          <TabNav.Link active={category === "now_playing"} href="#" onClick={() => handleCategoryChange("now_playing")}>
+          <TabNav.Link active={category === "now_playing"} onClick={() => handleCategoryChange("now_playing")}>
             Now Playing
           </TabNav.Link>
-          <TabNav.Link active={category === "popular"} href="#" onClick={() => handleCategoryChange("popular")}>
+          <TabNav.Link active={category === "popular"} onClick={() => handleCategoryChange("popular")}>
             Popular
           </TabNav.Link>
-          <TabNav.Link active={category === "top_rated"} href="#" onClick={() => handleCategoryChange("top_rated")}>
+          <TabNav.Link active={category === "top_rated"} onClick={() => handleCategoryChange("top_rated")}>
             Top Rated
           </TabNav.Link>
-          <TabNav.Link active={category === "upcoming"} href="#" onClick={() => handleCategoryChange("upcoming")}>
+          <TabNav.Link active={category === "upcoming"} onClick={() => handleCategoryChange("upcoming")}>
             Upcoming
           </TabNav.Link>
         </TabNav.Root>

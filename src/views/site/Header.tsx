@@ -1,11 +1,13 @@
 import { SearchBar } from "@ics4u-assignment-04/components";
 import { Flex, SegmentedControl, Separator, TabNav, Text } from "@radix-ui/themes";
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 export const Header = () => {
+  const navigate = useNavigate();
   const [query, setQuery] = useState("");
 
- //console.log(query);
+  //console.log(query);
 
   return (
     <>
@@ -15,12 +17,12 @@ export const Header = () => {
             TMDB Explorer
           </Text>
           <TabNav.Root>
-            <TabNav.Link active href="#">
+            <TabNav.Link active onClick={() => navigate("/movie/category/now_playing")}>
               Movie
             </TabNav.Link>
-            <TabNav.Link href="#">TV</TabNav.Link>
-            <TabNav.Link href="#">Trending</TabNav.Link>
-            <TabNav.Link href="#">Genre</TabNav.Link>
+            <TabNav.Link onClick={() => navigate("/tv/category/airing_today")}>TV</TabNav.Link>
+            <TabNav.Link>Trending</TabNav.Link>
+            <TabNav.Link>Genre</TabNav.Link>
           </TabNav.Root>
         </Flex>
         <Flex gap={"5"}>
