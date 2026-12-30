@@ -17,12 +17,10 @@ export const Header = () => {
             TMDB Explorer
           </Text>
           <TabNav.Root>
-            <TabNav.Link active onClick={() => navigate("/movie/category/now_playing")}>
-              Movie
-            </TabNav.Link>
+            <TabNav.Link onClick={() => navigate("/movie/category/now_playing")}>Movie</TabNav.Link>
             <TabNav.Link onClick={() => navigate("/tv/category/airing_today")}>TV</TabNav.Link>
             <TabNav.Link onClick={() => navigate("/trending/movie")}>Trending</TabNav.Link>
-            <TabNav.Link>Genre</TabNav.Link>
+            <TabNav.Link onClick={() => navigate("/genre/movie/action")}>Genre</TabNav.Link>
           </TabNav.Root>
         </Flex>
         <Flex gap={"5"}>
