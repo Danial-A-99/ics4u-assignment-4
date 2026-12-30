@@ -21,7 +21,7 @@ export const Header = () => {
               Movie
             </TabNav.Link>
             <TabNav.Link onClick={() => navigate("/tv/category/airing_today")}>TV</TabNav.Link>
-            <TabNav.Link>Trending</TabNav.Link>
+            <TabNav.Link onClick={() => navigate("/trending/movie")}>Trending</TabNav.Link>
             <TabNav.Link>Genre</TabNav.Link>
           </TabNav.Root>
         </Flex>
